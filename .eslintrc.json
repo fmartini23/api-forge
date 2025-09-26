@@ -1,0 +1,46 @@
+{
+    "env": {
+      "commonjs": true,
+      "es2021": true,
+      "node": true,
+      "jest": true
+    },
+    "extends": [
+      "eslint:recommended",
+      "plugin:prettier/recommended"
+    ],
+    "parserOptions": {
+      "ecmaVersion": "latest"
+    },
+    "plugins": [
+      "prettier"
+    ],
+    "rules": {
+      // Regra do Prettier: força a conformidade com as regras de formatação do Prettier.
+      "prettier/prettier": "warn",
+  
+      // Desativa a regra "no-unused-vars" para a variável "next" em middlewares,
+      // pois ela é necessária na assinatura da função, mesmo que não seja usada.
+      "no-unused-vars": [
+        "warn",
+        {
+          "argsIgnorePattern": "^next$"
+        }
+      ],
+  
+      // Permite o uso de console.log/warn/error, pois estamos construindo uma ferramenta
+      // de linha de comando e um logger simples. Em uma aplicação de produção,
+      // você poderia restringir isso para forçar o uso de um logger específico.
+      "no-console": "off",
+  
+      // Força o uso de '===', mas permite '== null' para checar tanto null quanto undefined.
+      "eqeqeq": [
+        "error",
+        "always",
+        {
+          "null": "ignore"
+        }
+      ]
+    }
+  }
+  

@@ -1,0 +1,21 @@
+{
+    "name": "api-forge-example-basic-jwt",
+    "version": "1.0.0",
+    "description": "Example server demonstrating JWT authentication with api-forge v2 (Fastify).",
+    "private": true,
+    "main": "index.js",
+    "scripts": {
+      "start": "node index.js",
+      "dev": "nodemon index.js"
+    },
+    "author": "Fernando Martini <https://github.com/fmartini23>",
+    "license": "MIT",
+    "dependencies": {
+      "api-forge": "file:../..",
+      "zod": "^3.22.4"
+    },
+    "devDependencies": {
+      "nodemon": "^3.0.1"
+    }
+  }
+  
